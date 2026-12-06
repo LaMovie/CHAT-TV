@@ -261,7 +261,7 @@
             }
 
             try {
-                await fetch('https://ludicrous-stream-live-pulse.base44.app/api/messages', {
+                await fetch('https://preview-sandbox--6b15c5db7b783afb6fadda2c.base44.app/api/messages', {
                     method: 'POST',
                     headers: {'Content-Type': 'application/json'},
                     body: JSON.stringify({user, msg})
@@ -319,7 +319,7 @@
 
         async function actualizar() {
             try {
-                const res = await fetch('https://ludicrous-stream-live-pulse.base44.app/api/messages');
+                const res = await fetch('https://preview-sandbox--6b15c5db7b783afb6fadda2c.base44.app/api/messages');
                 const data = await res.json();
                 renderizarChat(data.messages);
             } catch (e) { }
